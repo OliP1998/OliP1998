@@ -11,7 +11,7 @@ OLS regression on 8,000 student observations modeling grades from gaming, study,
 
 - **Languages:** R
 - **Methods:** OLS regression, econometric modeling, statistical inference, model selection
-- **Tools:** Quarto, Excel, Git/GitHub
+- **Tools:** Quarto, Excel
 
 ## Interests
 
