@@ -9,7 +9,7 @@ OLS regression on 8,000 student observations modeling grades from gaming, study,
 
 ## Skills
 
-- **Languages:** R, Python, working knowledge of C/C++
+- **Languages:** R
 - **Methods:** OLS regression, econometric modeling, statistical inference, model selection
 - **Tools:** Quarto, Excel, Git/GitHub
 
